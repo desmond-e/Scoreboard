@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" /> -->
+    <link rel="stylesheet" href="style.css">
+    <title>Score board</title>
+</head>
+<body>
+    <div class="container">
+        <h1>00:00</h1>
+        <button onclick="newGame()" class="new-game">New Game</button>
+        <div class="teams">
+            <div class="team-sin">
+                <h2 class="name">Guest</h2>
+                <p id="guest-score" class="score">24</p>
+                <div class="buttons">
+                    <button onclick="guest1()" class="team-btn">+1</button>
+                    <button onclick="guest2()" class="team-btn">+2</button>
+                    <button onclick="guest3()" class="team-btn">+3</button>
+                </div>
+            </div>
+
+            <div class="extra">
+                <div class="quarter-wrap">
+                    <h3 class="quarter">2</h3>
+                    <p>Qtr</p>
+                </div>
+
+                <div class="foul-wrap">
+                    <div class="foul">
+                        <h3 class="foul-score">6</h3>
+                        <h3 class="foul-score">7</h3>
+                    </div>
+                    <p>Foul</p>
+
+                </div>
+                
+                <!-- <div class="lead">
+                    <i class="fa-solid fa-caret-left"></i>
+                    <i class="fa-solid fa-caret-right"></i>
+                </div> -->
+
+            </div>
+
+            <div class="team-sin">
+                <h2 class="name">Home</h2>
+                <p id="home-score" class="score">28</p>
+                <div class="buttons">
+                    <button onclick="home1()" class="team-btn">+1</button>
+                    <button onclick="home2()" class="team-btn">+2</button>
+                    <button onclick="home3()" class="team-btn">+3</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>

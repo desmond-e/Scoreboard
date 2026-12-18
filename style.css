@@ -1,0 +1,109 @@
+body {
+    margin: 0;
+}
+
+@font-face {
+    font-family: cubarsi;
+    src: url(Cubarsi.ttf);
+}
+
+@font-face {
+    font-family: led;
+    src:url(enhanced_led_board-7.ttf) ;
+}
+
+.container {
+    max-width: 600px;
+    padding: 20px 10px 30px 10px;
+    background: #001d2c;
+    margin: 30px auto;
+    text-align: center;
+    color: #f1f1f1;
+    border-radius: 5px;
+}
+
+.container h1 {
+    font-size: 70px;
+    margin: 0 0 10px 0;
+    font-family: cubarsi;
+    letter-spacing: 8px;
+}
+
+.new-game {
+    border-radius: 8px;
+    padding: 5px 10px;
+    background: #c1121f;
+    color: #f1f1f1;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.teams {
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.name {
+    font-size: 30px;
+    margin: 0;
+}
+
+.score {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 45px;
+    padding-left: 6px;
+    margin: 10px 0 20px 0;
+    background: #f5f2f2;
+    font-weight: 800;
+    border-radius: 8px;
+    color: #c1121f ;
+    height: 100px;
+    width: 120px;
+    font-family: led;
+}
+
+.extra {
+    margin-top: 30px;
+}
+
+.quarter {
+    width: 30px;
+    font-size: 30px;
+    margin: 10px auto 0 auto;
+    padding: 4px 8px;
+    background: #f5f2f2;
+    font-weight: 600;
+    border-radius: 4px;
+    color: #c1121f ;
+}
+
+.quarter-wrap p, .foul-wrap p {
+    font-size: 20px;
+    margin: 5px 0 0 0;
+}
+
+.foul {
+    display: flex;
+}
+
+.foul-score {
+    width: 20px;
+    font-size: 20px;
+    margin: 10px 2px 0px 2px;
+    padding: 2px 2px;
+    background: #f5f2f2;
+    font-weight: 600;
+    border-radius: 4px;
+    color: #c1121f ; 
+}
+
+.team-btn {
+    border: 1px solid #f5f2f2;
+    background: none;
+    color: #f1f1f1;
+    border-radius: 5px;
+    padding: 10px;
+}
